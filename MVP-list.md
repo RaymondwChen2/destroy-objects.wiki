@@ -1,4 +1,5 @@
 -User instruction for the game
--Creating a new player
+- Creating a new player
+- start, pause, reset game
 - Objects falling from the sky
 - shooting the object to destroy it
