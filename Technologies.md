@@ -1,0 +1,4 @@
+- Canvas
+   - A HTML element that is use to draw graphics on web page
+- JavaScript
+  - a scripting or programming language that allows you to implement complex features on web pages
